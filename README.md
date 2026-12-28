@@ -23,22 +23,39 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit, Ju
 
 ```text
 MLOPSprojet/
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
+│
 ├── notebooks/
+│   └── .gitkeep
+│
 ├── src/
+│   ├── __init__.py
 │   ├── config.py
-│   ├── data/
-│   ├── features/
-│   ├── models/
-│   └── evaluation/
+│   ├── acp_acm_mapping.py
+│   ├── data_cleaning.py
+│   ├── eda_visualization.py
+│   ├── logistic_regression.py
+│   ├── model_evaluation.py
+│   └── xgboost_model.py
+│
 ├── models/
+│   └── .gitkeep
+│
 ├── reports/
 │   ├── figures/
-│   └── tables/
+│   ├── tables/
+│   └── synthese_eda.txt
+│
 ├── app/
+│   └── app.py
+│
 ├── tests/
+│   └── .gitkeep
+│
+├── .gitignore
 ├── README.md
 ├── pyproject.toml
 └── uv.lock
