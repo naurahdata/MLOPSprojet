@@ -1,0 +1,123 @@
+SYNTHÈSE DE L'ANALYSE EXPLORATOIRE DES DONNÉES IMMOBILIÈRES
+============================================================
+
+1. PRÉSENTATION GÉNÉRALE
+
+L'analyse exploratoire porte sur un jeu de données immobilières de 500 000 observations et 15 variables.
+
+L'objectif est d'étudier les caractéristiques des biens immobiliers et leur relation avec la rapidité de location.
+
+La variable cible est location_rapide, qui distingue deux catégories :
+- Location rapide : délai inférieur à 30 jours.
+- Location lente : délai supérieur ou égal à 30 jours.
+
+2. QUALITÉ DES DONNÉES
+
+Les principales vérifications donnent les résultats suivants :
+
+- Nombre d'observations : 500 000
+- Nombre de variables : 15
+- Valeurs manquantes : 8 650 (1,73 %)
+- Variable concernée : nb_pieces
+- Nombre de doublons : 0
+- Nombre de distances négatives : 0
+
+Les données présentent une qualité globalement satisfaisante après le travail de préparation.
+
+3. RÉPARTITION DE LA VARIABLE CIBLE
+
+La répartition des locations est la suivante :
+
+- Locations rapides : 210 000 (42 %)
+- Locations de 30 jours ou plus : 290 000 (58 %)
+
+Les locations lentes sont majoritaires dans le jeu de données.
+
+4. PRINCIPAUX RÉSULTATS DES ANALYSES DESCRIPTIVES
+
+Quelques caractéristiques numériques :
+
+- Surface moyenne : 92,18 m²
+- Nombre moyen de pièces : 3,15
+- Distance moyenne au centre : 5,35 km
+- Loyer mensuel moyen : 477,89 KFCFA
+- Délai moyen de location : 45,53 jours
+
+Concernant les variables qualitatives :
+- Brazzaville représente 45,16 % des biens.
+- Les appartements représentent 35,03 % des biens.
+- Les biens en bon état représentent 54,02 %.
+- 73,98 % des biens disposent d'un accès à une route bitumée.
+- 40,95 % disposent d'un groupe électrogène ou d'un forage.
+
+5. ANALYSE BIVARIÉE
+
+L'analyse comparative selon la rapidité de location montre notamment :
+
+- Les locations rapides concernent des biens dont la surface moyenne est de 87,67 m², contre 95,45 m² pour les locations lentes.
+- Le loyer moyen est de 433,14 KFCFA pour les locations rapides, contre 510,30 KFCFA pour les locations lentes.
+- La distance moyenne au centre est de 4,95 km pour les locations rapides, contre 5,64 km pour les locations lentes.
+
+Ces résultats suggèrent que les biens plus petits, moins chers et plus proches du centre sont associés à des délais de location plus courts.
+
+6. TESTS DE MANN-WHITNEY
+
+Les tests de Mann-Whitney ont été réalisés pour comparer les distributions des variables numériques entre les deux groupes de locations.
+
+Résultats :
+
+- Surface : taille d'effet = -0,0759
+- Nombre de pièces : taille d'effet = -0,0519
+- Distance au centre : taille d'effet = -0,1249
+- Loyer mensuel : taille d'effet = -0,1054
+
+Les résultats indiquent des différences statistiquement significatives entre les groupes.
+
+Cependant, les tailles d'effet restent faibles, ce qui montre que les différences observées sont limitées en importance pratique.
+
+7. TESTS DU KHI-DEUX ET V DE CRAMER
+
+Les tests du Khi-deux permettent d'étudier l'association entre les variables qualitatives et la rapidité de location.
+
+Résultats de V de Cramer :
+
+- État du bien : 0,257855
+- Accès à une route bitumée : 0,154056
+- Ville : 0,095884
+- Groupe électrogène ou forage : 0,089009
+- Type de bien : 0,084286
+
+Interprétation :
+
+L'état du bien présente l'association la plus forte avec la rapidité de location.
+
+L'accès à une route bitumée présente également une association, mais plus faible.
+
+Les autres variables présentent des associations faibles.
+
+Les tests du Khi-deux sont statistiquement significatifs. Toutefois, la significativité statistique ne signifie pas nécessairement que l'association est forte.
+
+8. ANALYSE DES CORRÉLATIONS
+
+Les principales corrélations observées sont :
+
+- Surface et loyer mensuel : 0,833
+- Nombre de pièces et loyer mensuel : 0,807
+- Latitude et longitude : 0,496
+- Distance au centre et loyer mensuel : 0,032
+
+La surface et le nombre de pièces présentent de fortes corrélations positives avec le loyer mensuel.
+
+9. CONCLUSION GÉNÉRALE
+
+L'analyse exploratoire met en évidence plusieurs caractéristiques associées à la rapidité de location des biens immobiliers.
+
+L'état du bien apparaît comme la variable qualitative présentant la plus forte association avec la cible.
+
+Les analyses numériques montrent également des différences entre les biens loués rapidement et ceux dont la location prend 30 jours ou plus.
+
+Ces résultats constituent une base pour la sélection et l'étude des variables lors de la phase de modélisation prédictive.
+
+Il convient toutefois de rappeler que les associations statistiques observées ne démontrent pas une relation de causalité.
+
+Les résultats de cette analyse exploratoire serviront de référence pour les étapes suivantes du projet.
